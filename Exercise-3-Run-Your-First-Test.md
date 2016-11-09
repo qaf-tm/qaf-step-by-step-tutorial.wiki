@@ -1,10 +1,12 @@
+# Exercise 3 Run Your First Test
+
 In this Exercise, we will do required run configuration and run the test on chrome browser.
 
-# Configure your run 
+## Configure your run 
 
-## Download ChormeDriver
+### Download ChormeDriver
 You can download it from [here](https://sites.google.com/a/chromium.org/chromedriver/downloads)
-## Set Application properties
+### Set Application properties
 
 open `application.properties` file and set following properties
 
@@ -15,9 +17,9 @@ webdriver.chrome.driver=<location_of_chromedriver>
 
 ```
 
-## Create XML Configuration file
+### Create XML Configuration file
 Create/open `testrun_config.xml` under config directory
-### Configuration file to run BDD tests
+#### Configuration file to run BDD tests
 
 ``` xml
 
@@ -29,7 +31,7 @@ Create/open `testrun_config.xml` under config directory
 	</test>
 </suite>
 ```
-### Configuration file to run Java tests
+#### Configuration file to run Java tests
 
 
 ``` xml
@@ -42,14 +44,14 @@ Create/open `testrun_config.xml` under config directory
 	</test>
 </suite>
 ```
-# Run your test
+## Run your test
 Right click build.xml and run as ant build. You also can right click xml configuration file and run as 'TestNG Suite'
 
-# See Report
+## See Report
 
 Open `dashboard.htm` in Firefox.
 
-# References
+## References
   1. [List of properties](https://qmetry.github.io/qaf/latest/properties_list.html)
   2. [Setting Properies](https://qmetry.github.io/qaf/latest/different_ways_of_providing_prop.html)
   3. [How to use driver](https://qmetry.github.io/qaf/latest/how_to_use_driver.html)
