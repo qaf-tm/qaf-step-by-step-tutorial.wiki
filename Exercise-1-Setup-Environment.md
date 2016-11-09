@@ -5,7 +5,7 @@ This is the first step to start automation using QAF.
 ## Pre-requisites
 Required java 1.7 or later, you can obtain it from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-### QAS users
+### QAS Users
 Create new automation project.
 
 ### Eclipse Users
@@ -15,6 +15,6 @@ Create new automation project.
    * [Apache IvyDE plugin](https://ant.apache.org/ivy/ivyde/download.html)
    * [BDD Editor plugin](https://qmetry.github.io/qaf/editor/bdd/eclipse/) - BDD and Gherkin Editor for BDD test authoring
 
-3. Create New Project
+## Create New Project
 
    Download [qaf-example-project-skeleton.zip](https://github.com/qmetry/qaf-step-by-step-tutorial/releases/download/Exercise-1/qaf-example-project-skeleton.zip). You can directly import project in Eclipse, refer [Importing existing projects](http://help.eclipse.org/kepler/topic/org.eclipse.platform.doc.user/tasks/tasks-importproject.htm?cp=0_3_10_0) for help. Example project uses ANT as build tool and IVY for dependncy management.
