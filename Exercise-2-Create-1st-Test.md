@@ -111,6 +111,8 @@ public class Suite1 extends WebDriverTestCase {
 }
  ```
 
+Next: [Exercise-3: Run Your First Test](Exercise-3-Run-Your-First-Test)
+
 ### References
  1. <a href="https://qmetry.github.io/qaf/latest/understand_dirstructure.html" target="_blank">Understating Directory Structure:link:</a>
  2. <a href="https://qmetry.github.io/qaf/latest/locator_repository.html" target="_blank">Locator Repository:link:</a>
