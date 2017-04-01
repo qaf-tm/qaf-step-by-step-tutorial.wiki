@@ -21,9 +21,12 @@ STEP-DEF: search for {term}
 END
 ```
 
+```
 SCENARIO: SampleTest
 META-DATA: {"description":"Sample Test Scenario","groups":["SMOKE"]}
     Given get '/'
     When search for 'Git reporsitory QAF'
     Then verify link with partial text 'qaf' is present 
 END
+
+```
