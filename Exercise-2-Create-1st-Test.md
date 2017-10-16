@@ -53,7 +53,7 @@ btn.search = name=btnG
     SCENARIO: SampleTest
     META-DATA: {"description":"Sample Test Scenario","groups":["SMOKE"]}
 	    Given get '/'
-	    When sendkeys 'Git reporsitory QAF' to 'txt.searchbox'
+	    When sendkeys 'Git reporsitory QAF' into 'txt.searchbox'
 	    And click on 'btn.search'
 	    Then verify link with partial text 'qaf' is present 
     END
