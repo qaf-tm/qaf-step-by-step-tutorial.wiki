@@ -54,7 +54,7 @@ btn.search = name=btnG
     META-DATA: {"description":"Sample Test Scenario","groups":["SMOKE"]}
 	    Given get '/'
 	    When sendkeys 'Git reporsitory QAF' into 'txt.searchbox'
-	    And click on 'btn.search'
+	    And submit 'txt.searchbox'
 	    Then verify link with partial text 'qaf' is present 
     END
     ```
@@ -68,6 +68,7 @@ package qaf.example.tests;
 
 import org.testng.annotations.Test;
 import com.qmetry.qaf.automation.ui.WebDriverTestCase;
+import static com.qmetry.qaf.automation.step.CommonStep.*;
 
 public class Suite1 extends WebDriverTestCase {
 
@@ -87,7 +88,7 @@ public class Suite1 extends WebDriverTestCase {
  ```java
  	   get("/");
 	   sendKeys("Git reporsitory QAF", "txt.searchbox");
-	   click("btn.search");
+	   submit("txt.searchbox");
 	   verifyLinkWithPartialTextPresent("qaf");
  ```
  
@@ -98,6 +99,7 @@ package qaf.example.tests;
 
 import org.testng.annotations.Test;
 import com.qmetry.qaf.automation.ui.WebDriverTestCase;
+import static com.qmetry.qaf.automation.step.CommonStep.*;
 
 public class Suite1 extends WebDriverTestCase {
 
